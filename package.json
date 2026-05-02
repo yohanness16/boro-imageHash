@@ -1,5 +1,5 @@
 {
-  "name": "image-shield",
+  "name": "boro-shield",
   "version": "1.0.0",
   "author": "yohanness16",
   "description": "Zero-dependency invisible DCT image watermarking and provenance verification. Pure Node.js — no native addons, no external packages.",
