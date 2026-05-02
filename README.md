@@ -1,4 +1,12 @@
 # 🛡️ Boro-Shield
+<p align="left">
+  <img src="https://img.shields.io/npm/v/boro-shield?color=orange&style=flat-square" />
+  <img src="https://img.shields.io/bundlephobia/min/boro-shield?color=green&style=flat-square" />
+  <img src="https://img.shields.io/github/license/yohanness16/boro-imageHash?style=flat-square" />
+  <a href="https://github.com/yohanness16/boro-imageHash/stargazers">
+    <img src="https://img.shields.io/github/stars/yohanness16/boro-imageHash?style=social" />
+  </a>
+</p>
 
 > **Zero-dependency** invisible image watermarking and provenance verification for Node.js.
 
