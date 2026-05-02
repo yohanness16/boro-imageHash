@@ -1,0 +1,47 @@
+{
+  "name": "boro-shield",
+  "version": "1.0.0",
+  "description": "Zero-dependency invisible DCT image watermarking and provenance verification. Pure Node.js — no native addons, no external packages.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "watermark",
+    "invisible-watermark",
+    "steganography",
+    "dct",
+    "image-fingerprint",
+    "perceptual-hash",
+    "image-provenance",
+    "ai-detection",
+    "copyright",
+    "zero-dependency",
+    "no-deps"
+  ],
+  "author": "Yohannes",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
